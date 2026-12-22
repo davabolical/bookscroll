@@ -1,0 +1,6 @@
+node_modules/
+dist/
+test/out/
+# real books the tests download; they aren't ours to redistribute
+test/fixtures/real/
+.DS_Store

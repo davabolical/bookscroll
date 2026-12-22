@@ -1,0 +1,246 @@
+{
+  "jszip.min.js": {
+    "url": "https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js",
+    "sha256": "acc7e41455a80765b5fd9c7ee1b8078a6d160bbbca455aeae854de65c947d59e"
+  },
+  "pdfjs/pdf.min.js": {
+    "url": "https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js",
+    "sha256": "5b5799e6f8c680663207ac5b42ee14eed2a406fa7af48f50c154f0c0b1566946"
+  },
+  "pdfjs/pdf.worker.min.js": {
+    "url": "https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js",
+    "sha256": "feabdf309770ed24bba31a5467836cdc8cf639c705af27d52b585b041bb8527b"
+  },
+  "fonts/AtkinsonHyperlegible-italic-400-latin-ext.woff2": {
+    "url": "https://fonts.gstatic.com/s/atkinsonhyperlegible/v12/9Bt43C1KxNDXMspQ1lPyU89-1h6ONRlW45G056IkUwCgblWmLWQ.woff2",
+    "sha256": "fde16438f63b803e79eab5681554bf1c2918acc9520e4cd21b7d4c6e13ceafbb"
+  },
+  "fonts/AtkinsonHyperlegible-italic-400-latin.woff2": {
+    "url": "https://fonts.gstatic.com/s/atkinsonhyperlegible/v12/9Bt43C1KxNDXMspQ1lPyU89-1h6ONRlW45G056IqUwCgblWm.woff2",
+    "sha256": "5ee711c886e479406e0ef239f5cc6db7cae99906af00e774950d96189113ed9d"
+  },
+  "fonts/AtkinsonHyperlegible-normal-400-latin-ext.woff2": {
+    "url": "https://fonts.gstatic.com/s/atkinsonhyperlegible/v12/9Bt23C1KxNDXMspQ1lPyU89-1h6ONRlW45G07JIoWQeCbGWn.woff2",
+    "sha256": "e15e89caea888e8df98f6705fc0a5968aa4f62076da8fe9667c8dd4a197ff4ef"
+  },
+  "fonts/AtkinsonHyperlegible-normal-400-latin.woff2": {
+    "url": "https://fonts.gstatic.com/s/atkinsonhyperlegible/v12/9Bt23C1KxNDXMspQ1lPyU89-1h6ONRlW45G04pIoWQeCbA.woff2",
+    "sha256": "a60206dd4793eb886952e48dc3e1c1d59942c004b2ab1e0086e7ccd156a7852d"
+  },
+  "fonts/AtkinsonHyperlegible-normal-700-latin-ext.woff2": {
+    "url": "https://fonts.gstatic.com/s/atkinsonhyperlegible/v12/9Bt73C1KxNDXMspQ1lPyU89-1h6ONRlW45G8Wbc9eiWPRl-uFV24.woff2",
+    "sha256": "69b1029853229409286380f46b81a137c566825a0b1cd458f2a3536df8459805"
+  },
+  "fonts/AtkinsonHyperlegible-normal-700-latin.woff2": {
+    "url": "https://fonts.gstatic.com/s/atkinsonhyperlegible/v12/9Bt73C1KxNDXMspQ1lPyU89-1h6ONRlW45G8Wbc9dCWPRl-uFQ.woff2",
+    "sha256": "1cc7c0c5fbf16d1be3cb6d95c89fc0afd0e11f264e239ac97c64a326c5d88fe4"
+  },
+  "fonts/Cinzel-normal-400-700-latin-ext.woff2": {
+    "url": "https://fonts.gstatic.com/s/cinzel/v26/8vIJ7ww63mVu7gt7-GT7PkRXM8Xx.woff2",
+    "sha256": "bd11c74f54739723a68677a077d6d562f3e5d09b9bb822eb658ee5314d1a9614"
+  },
+  "fonts/Cinzel-normal-400-700-latin.woff2": {
+    "url": "https://fonts.gstatic.com/s/cinzel/v26/8vIJ7ww63mVu7gt79mT7PkRXMw.woff2",
+    "sha256": "ef95296c778719c3d658a8284d65078100450948851b9114485ada01d9d3d3f8"
+  },
+  "fonts/EBGaramond-italic-400-800-cyrillic-ext.woff2": {
+    "url": "https://fonts.gstatic.com/s/ebgaramond/v33/SlGWmQSNjdsmc35JDF1K5GRweDY1ZyHKpWiGIg.woff2",
+    "sha256": "8b2dcef53a6ade1cbbe7038372cccf1585cc766a09ff1db0b70246bca39d6b72"
+  },
+  "fonts/EBGaramond-italic-400-800-cyrillic.woff2": {
+    "url": "https://fonts.gstatic.com/s/ebgaramond/v33/SlGWmQSNjdsmc35JDF1K5GRweD81ZyHKpWiGIg.woff2",
+    "sha256": "d2c4018bf5127a0d3d761c537ab8d96d4bbfb27c592835d23f7ac9db77c11980"
+  },
+  "fonts/EBGaramond-italic-400-800-greek-ext.woff2": {
+    "url": "https://fonts.gstatic.com/s/ebgaramond/v33/SlGWmQSNjdsmc35JDF1K5GRweDc1ZyHKpWiGIg.woff2",
+    "sha256": "6f05b7834287650ff917192744e045ca26b78fbfce32a68879fa8169e556275b"
+  },
+  "fonts/EBGaramond-italic-400-800-greek.woff2": {
+    "url": "https://fonts.gstatic.com/s/ebgaramond/v33/SlGWmQSNjdsmc35JDF1K5GRweDg1ZyHKpWiGIg.woff2",
+    "sha256": "09d8e9535aa76ce24b659ab15c402765d8c1741222f2ba7a10661ceec69f02ef"
+  },
+  "fonts/EBGaramond-italic-400-800-vietnamese.woff2": {
+    "url": "https://fonts.gstatic.com/s/ebgaramond/v33/SlGWmQSNjdsmc35JDF1K5GRweDQ1ZyHKpWiGIg.woff2",
+    "sha256": "ad65742680d232e669d8457524be63fd6a847ddc4f94f26ee81e3ac1c3d03960"
+  },
+  "fonts/EBGaramond-italic-400-800-latin-ext.woff2": {
+    "url": "https://fonts.gstatic.com/s/ebgaramond/v33/SlGWmQSNjdsmc35JDF1K5GRweDU1ZyHKpWiGIg.woff2",
+    "sha256": "0077bd5045a699e2d26d1fc5a6071f865ec0698ba419cad62ce9465b59b6d47c"
+  },
+  "fonts/EBGaramond-italic-400-800-latin.woff2": {
+    "url": "https://fonts.gstatic.com/s/ebgaramond/v33/SlGWmQSNjdsmc35JDF1K5GRweDs1ZyHKpWg.woff2",
+    "sha256": "d2761541b314509e02df3539cd35fc712954a48a50f4e0ab424dde817c699c2a"
+  },
+  "fonts/EBGaramond-normal-400-800-cyrillic-ext.woff2": {
+    "url": "https://fonts.gstatic.com/s/ebgaramond/v33/SlGUmQSNjdsmc35JDF1K5GR4SDk_YAPIlWk.woff2",
+    "sha256": "2db942ef6f5237810b751b686706fbd08969a28d055318a9a8fb4a1ec99bbcce"
+  },
+  "fonts/EBGaramond-normal-400-800-cyrillic.woff2": {
+    "url": "https://fonts.gstatic.com/s/ebgaramond/v33/SlGUmQSNjdsmc35JDF1K5GRxSDk_YAPIlWk.woff2",
+    "sha256": "171a104fa20c9ccf6c25945151a98b37ed2ae26986c2e01f9afda65ee2fa9f77"
+  },
+  "fonts/EBGaramond-normal-400-800-greek-ext.woff2": {
+    "url": "https://fonts.gstatic.com/s/ebgaramond/v33/SlGUmQSNjdsmc35JDF1K5GR5SDk_YAPIlWk.woff2",
+    "sha256": "65f7302476afd8d89c200101a987691cd99da017e25fb4bf8f57c385f69e9b6f"
+  },
+  "fonts/EBGaramond-normal-400-800-greek.woff2": {
+    "url": "https://fonts.gstatic.com/s/ebgaramond/v33/SlGUmQSNjdsmc35JDF1K5GR2SDk_YAPIlWk.woff2",
+    "sha256": "19e98f32f56c0f648cc511d29305b295f6f63a7cf1f1c72eb8516dd21e69a705"
+  },
+  "fonts/EBGaramond-normal-400-800-vietnamese.woff2": {
+    "url": "https://fonts.gstatic.com/s/ebgaramond/v33/SlGUmQSNjdsmc35JDF1K5GR6SDk_YAPIlWk.woff2",
+    "sha256": "d858010614321f668ca37def13edb91c98f9747d5126092a9dcbff264d6eb948"
+  },
+  "fonts/EBGaramond-normal-400-800-latin-ext.woff2": {
+    "url": "https://fonts.gstatic.com/s/ebgaramond/v33/SlGUmQSNjdsmc35JDF1K5GR7SDk_YAPIlWk.woff2",
+    "sha256": "c2fa6862b03629214873944b171b0df1189420be52aabd82142d45f96fdce588"
+  },
+  "fonts/EBGaramond-normal-400-800-latin.woff2": {
+    "url": "https://fonts.gstatic.com/s/ebgaramond/v33/SlGUmQSNjdsmc35JDF1K5GR1SDk_YAPI.woff2",
+    "sha256": "68fd4b247dde89984ee835d99953d235e4927be2b1b732ad81173b519869cee8"
+  },
+  "fonts/IMFellEnglish-italic-400-latin.woff2": {
+    "url": "https://fonts.gstatic.com/s/imfellenglish/v14/Ktk3ALSLW8zDe0rthJysWrnLsAzHFZOafYtq5Mzh.woff2",
+    "sha256": "8fc678575e83868f82ce5aa6e023f056ea68d480e16dd108b3e14bc375c8fdea"
+  },
+  "fonts/IMFellEnglish-normal-400-latin.woff2": {
+    "url": "https://fonts.gstatic.com/s/imfellenglish/v14/Ktk1ALSLW8zDe0rthJysWrnLsAzHEKOYd4xI5g.woff2",
+    "sha256": "248300df1647bec49155a5cada1d65f719ae633ef48564d1f19b135a8a5b7f5f"
+  },
+  "fonts/Inter-italic-300-700-cyrillic-ext.woff2": {
+    "url": "https://fonts.gstatic.com/s/inter/v21/UcCm3FwrK3iLTcvnUwkT9mI1F55MKw.woff2",
+    "sha256": "974fe69be65d7e5c025b68ae1e1b48092037363c7cad9636a7eb43e42e8518ef"
+  },
+  "fonts/Inter-italic-300-700-cyrillic.woff2": {
+    "url": "https://fonts.gstatic.com/s/inter/v21/UcCm3FwrK3iLTcvnUwAT9mI1F55MKw.woff2",
+    "sha256": "925b918fe862f38fd9656d969090e081292afcfff733c46cfc485136d7d14315"
+  },
+  "fonts/Inter-italic-300-700-greek-ext.woff2": {
+    "url": "https://fonts.gstatic.com/s/inter/v21/UcCm3FwrK3iLTcvnUwgT9mI1F55MKw.woff2",
+    "sha256": "dbc57e88c2780c49fb1b105fbb77fd7a787dba68da8d7fbe6570e67b83b33652"
+  },
+  "fonts/Inter-italic-300-700-greek.woff2": {
+    "url": "https://fonts.gstatic.com/s/inter/v21/UcCm3FwrK3iLTcvnUwcT9mI1F55MKw.woff2",
+    "sha256": "380e26a8b1f42bc7e78b830e0c03f4d1c7a933b474c24ed41183b1433f09c9c0"
+  },
+  "fonts/Inter-italic-300-700-vietnamese.woff2": {
+    "url": "https://fonts.gstatic.com/s/inter/v21/UcCm3FwrK3iLTcvnUwsT9mI1F55MKw.woff2",
+    "sha256": "3c46bdaa4062d23e0bd83ae857f6ae10227288c2f89559a7b565f98e030d31c3"
+  },
+  "fonts/Inter-italic-300-700-latin-ext.woff2": {
+    "url": "https://fonts.gstatic.com/s/inter/v21/UcCm3FwrK3iLTcvnUwoT9mI1F55MKw.woff2",
+    "sha256": "7d263a256b5858b218171435d91c14b299b3aab4eb531f54b92df4ff0a5afe84"
+  },
+  "fonts/Inter-italic-300-700-latin.woff2": {
+    "url": "https://fonts.gstatic.com/s/inter/v21/UcCm3FwrK3iLTcvnUwQT9mI1F54.woff2",
+    "sha256": "124b693f9bb5663329a23e21e3b702ed9ae20a8298a1a7213cd56fc187a16800"
+  },
+  "fonts/Inter-normal-300-700-cyrillic-ext.woff2": {
+    "url": "https://fonts.gstatic.com/s/inter/v21/UcCo3FwrK3iLTcvvYwYZ8UA3J58.woff2",
+    "sha256": "942b71451b22e42c9a0d94e45bf3a5feac43b73e7a1256742ccf1a78974dc706"
+  },
+  "fonts/Inter-normal-300-700-cyrillic.woff2": {
+    "url": "https://fonts.gstatic.com/s/inter/v21/UcCo3FwrK3iLTcvmYwYZ8UA3J58.woff2",
+    "sha256": "a7f3e73668ccdd99ac9cccdb043e6e1238580a9fd38492c83a0e241bc6882aca"
+  },
+  "fonts/Inter-normal-300-700-greek-ext.woff2": {
+    "url": "https://fonts.gstatic.com/s/inter/v21/UcCo3FwrK3iLTcvuYwYZ8UA3J58.woff2",
+    "sha256": "009e52d835e45840b76aa92601cf1778c65e224ce7ea3ae887d708c6aa536f4b"
+  },
+  "fonts/Inter-normal-300-700-greek.woff2": {
+    "url": "https://fonts.gstatic.com/s/inter/v21/UcCo3FwrK3iLTcvhYwYZ8UA3J58.woff2",
+    "sha256": "b6a22966401b2b8892ecdd6e670c3c98bf2fd8f97e79b138a896f0942051ee33"
+  },
+  "fonts/Inter-normal-300-700-vietnamese.woff2": {
+    "url": "https://fonts.gstatic.com/s/inter/v21/UcCo3FwrK3iLTcvtYwYZ8UA3J58.woff2",
+    "sha256": "7cf8cea072b9c6563516b13e6abc88be1d5bfb25cb81724c42d4a480f2136989"
+  },
+  "fonts/Inter-normal-300-700-latin-ext.woff2": {
+    "url": "https://fonts.gstatic.com/s/inter/v21/UcCo3FwrK3iLTcvsYwYZ8UA3J58.woff2",
+    "sha256": "8bc9dee39deab5dc6599980e563c5023053387e4c391f5c419543e493e024c39"
+  },
+  "fonts/Inter-normal-300-700-latin.woff2": {
+    "url": "https://fonts.gstatic.com/s/inter/v21/UcCo3FwrK3iLTcviYwYZ8UA3.woff2",
+    "sha256": "dd8a4575be9806105ac3decd02805cd2782fe7c05abb02c582316bc436ce03ae"
+  },
+  "fonts/Literata-italic-400-700-cyrillic-ext.woff2": {
+    "url": "https://fonts.gstatic.com/s/literata/v40/or3NQ6P12-iJxAIgLYT1PLs1a-t7PU0AbeE9KPxYzNiCp1OUedn8VrLmQ0iSlcuFojBg.woff2",
+    "sha256": "048a2cd3290c13e674fe9d533628b18c7b600ff90a0004aa82be1d9b79e9eebf"
+  },
+  "fonts/Literata-italic-400-700-cyrillic.woff2": {
+    "url": "https://fonts.gstatic.com/s/literata/v40/or3NQ6P12-iJxAIgLYT1PLs1a-t7PU0AbeE9KPxYzNiCp1OUedn8VrLmSkiSlcuFojBg.woff2",
+    "sha256": "2faee8eb8df5f7d29a729b81e2ef1f57cf3bb823a92027cabedf5130070c72e8"
+  },
+  "fonts/Literata-italic-400-700-greek-ext.woff2": {
+    "url": "https://fonts.gstatic.com/s/literata/v40/or3NQ6P12-iJxAIgLYT1PLs1a-t7PU0AbeE9KPxYzNiCp1OUedn8VrLmQkiSlcuFojBg.woff2",
+    "sha256": "ac296694ab4c54ea42b30a93f89e17bf8de9dfddb5598d5b440d2c7847b091c0"
+  },
+  "fonts/Literata-italic-400-700-greek.woff2": {
+    "url": "https://fonts.gstatic.com/s/literata/v40/or3NQ6P12-iJxAIgLYT1PLs1a-t7PU0AbeE9KPxYzNiCp1OUedn8VrLmTUiSlcuFojBg.woff2",
+    "sha256": "126711862222df0713005dd15c00b0cddcdbdcea238d13556e78175ed96d8026"
+  },
+  "fonts/Literata-italic-400-700-vietnamese.woff2": {
+    "url": "https://fonts.gstatic.com/s/literata/v40/or3NQ6P12-iJxAIgLYT1PLs1a-t7PU0AbeE9KPxYzNiCp1OUedn8VrLmQUiSlcuFojBg.woff2",
+    "sha256": "e8a5dfcfafef0dc45359104eb7b25222d3351a2ee666ce1985c900cde2b9191a"
+  },
+  "fonts/Literata-italic-400-700-latin-ext.woff2": {
+    "url": "https://fonts.gstatic.com/s/literata/v40/or3NQ6P12-iJxAIgLYT1PLs1a-t7PU0AbeE9KPxYzNiCp1OUedn8VrLmQEiSlcuFojBg.woff2",
+    "sha256": "4b65b11f69183ab2be9e027314bf3105aab66578bd7dc7df92115a344d1a1a6f"
+  },
+  "fonts/Literata-italic-400-700-latin.woff2": {
+    "url": "https://fonts.gstatic.com/s/literata/v40/or3NQ6P12-iJxAIgLYT1PLs1a-t7PU0AbeE9KPxYzNiCp1OUedn8VrLmTkiSlcuFog.woff2",
+    "sha256": "8552d197eb02bdc753fc5355ad317d508b80a65acfa85a0cb58cf91aa2425dd5"
+  },
+  "fonts/Literata-normal-400-700-cyrillic-ext.woff2": {
+    "url": "https://fonts.gstatic.com/s/literata/v40/or3PQ6P12-iJxAIgLa78DkTtAoDhk0oVpaK3YLanFLHpPf2TbLi4J_zWTEKVt8m1ow.woff2",
+    "sha256": "9023f2c5cdbaf98b21f48e21591f777945a30491c59e77994117831608d5bf79"
+  },
+  "fonts/Literata-normal-400-700-cyrillic.woff2": {
+    "url": "https://fonts.gstatic.com/s/literata/v40/or3PQ6P12-iJxAIgLa78DkTtAoDhk0oVpaK3YLanFLHpPf2TbLi4J_XWTEKVt8m1ow.woff2",
+    "sha256": "c0963cb295d70107e2966cb2ec37741f9c34f363112298f4828a02ea68d315e7"
+  },
+  "fonts/Literata-normal-400-700-greek-ext.woff2": {
+    "url": "https://fonts.gstatic.com/s/literata/v40/or3PQ6P12-iJxAIgLa78DkTtAoDhk0oVpaK3YLanFLHpPf2TbLi4J_3WTEKVt8m1ow.woff2",
+    "sha256": "24ae3a0414fa4716b2ac45355ca1ca21c1618d521a949b938e40d17af909d899"
+  },
+  "fonts/Literata-normal-400-700-greek.woff2": {
+    "url": "https://fonts.gstatic.com/s/literata/v40/or3PQ6P12-iJxAIgLa78DkTtAoDhk0oVpaK3YLanFLHpPf2TbLi4J_LWTEKVt8m1ow.woff2",
+    "sha256": "8520ad8b96118d649eb140d4222d14ef9b5041bfc15da184360389e73a3ad29c"
+  },
+  "fonts/Literata-normal-400-700-vietnamese.woff2": {
+    "url": "https://fonts.gstatic.com/s/literata/v40/or3PQ6P12-iJxAIgLa78DkTtAoDhk0oVpaK3YLanFLHpPf2TbLi4J_7WTEKVt8m1ow.woff2",
+    "sha256": "2c67ea3faf6083ba7f358c17132cfc370e5bc72bfebc26b40f8b3c3aeb2304c3"
+  },
+  "fonts/Literata-normal-400-700-latin-ext.woff2": {
+    "url": "https://fonts.gstatic.com/s/literata/v40/or3PQ6P12-iJxAIgLa78DkTtAoDhk0oVpaK3YLanFLHpPf2TbLi4J__WTEKVt8m1ow.woff2",
+    "sha256": "3f1abb33549406163ab6f4984f4a5e2e1199bd59377ecf927da0c7484c7ad43d"
+  },
+  "fonts/Literata-normal-400-700-latin.woff2": {
+    "url": "https://fonts.gstatic.com/s/literata/v40/or3PQ6P12-iJxAIgLa78DkTtAoDhk0oVpaK3YLanFLHpPf2TbLi4J_HWTEKVt8k.woff2",
+    "sha256": "33b49c485e21a38bbfe68de764cc5b329b82c74e6ae4dc0cd9ace5b349da25fe"
+  },
+  "fonts/licenses/AtkinsonHyperlegible-OFL.txt": {
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/atkinsonhyperlegible/OFL.txt",
+    "sha256": "f32d22b3908fcad2c86a74000614ec22e6a7f66ea7e867e616026a27aebdc143"
+  },
+  "fonts/licenses/Cinzel-OFL.txt": {
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/cinzel/OFL.txt",
+    "sha256": "f2b3029aba64c378bf0963b62945eee15e564fe4330b934c8f2eb058282b5e83"
+  },
+  "fonts/licenses/EBGaramond-OFL.txt": {
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/ebgaramond/OFL.txt",
+    "sha256": "0985066662eb755ed3683ae5482a81a9195b49ce3f7e165cc2388b3dbece7dd7"
+  },
+  "fonts/licenses/IMFellEnglish-OFL.txt": {
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/imfellenglish/OFL.txt",
+    "sha256": "2a3ca501fc4d5efcad9798531e3e06962b1e20c60e464f6cbd6c17630112c773"
+  },
+  "fonts/licenses/Inter-OFL.txt": {
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/inter/OFL.txt",
+    "sha256": "5b9321a4298cfeb6b34354164a1c3afc3db114569984c502b9b35d988fd58c57"
+  },
+  "fonts/licenses/Literata-OFL.txt": {
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/literata/OFL.txt",
+    "sha256": "8742963604cd89dc81437811a850018fc03b2bfad686d7422c8235967c87614e"
+  }
+}

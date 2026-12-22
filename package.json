@@ -1,0 +1,24 @@
+{
+  "name": "bookscroll",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A phone ebook reader that sets EPUB and PDF books as full-screen pages you swipe through.",
+  "license": "UNLICENSED",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "vendor": "node scripts/vendor.js",
+    "icons": "node scripts/icons.js",
+    "build": "node scripts/build.js",
+    "serve": "node test/serve.js dist 8080 /",
+    "fixtures": "node test/make-fixtures.js",
+    "lint": "node test/lint.js",
+    "test": "node test/lint.js && node test/run.js && node scripts/build.js && BOOKSCROLL_ROOT=dist node test/run.js && node test/pwa.js",
+    "test:real": "node test/real.js && node scripts/build.js && BOOKSCROLL_ROOT=dist node test/real.js"
+  },
+  "devDependencies": {
+    "playwright": "1.55"
+  }
+}
